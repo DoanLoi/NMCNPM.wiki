@@ -53,7 +53,8 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
 			<a href="#">TWITTER</a>
 		</div>
 		<div class="col-sm-3 social-ic">
-			<a href="#">GOOGLE+</a>
+			<a href="#">GOOGLE+
+				</a>
 		</div>
 		<div class="col-sm-3 social-ic">
 			<a href="#">PINTEREST</a>
