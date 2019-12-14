@@ -19,7 +19,7 @@
 <html>
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <title>BK ACOUSTIC SHOP - THÔNG TIN ĐƠN PHẨM</title>
+        <title>BK ACOUSTIC SHOP - THÔNG TIN SẢN PHẨM</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
         <meta name="keywords" content="Classic Style Responsive web template, Bootstrap Web Templates, Flat Web Templates, Android Compatible web template, 
@@ -111,8 +111,8 @@
 
         <div class="banner-top">
             <div class="container">
-                <h2 class="animated wow fadeInLeft" data-wow-delay=".5s">Đơn Phẩm</h2>
-                <h3 class="animated wow fadeInRight" data-wow-delay=".5s"><a href="index.jsp">Trang Chủ</a><label>/</label>Đơn Phẩm</h3>
+                <h2 class="animated wow fadeInLeft" data-wow-delay=".5s">Sản Phẩm</h2>
+                <h3 class="animated wow fadeInRight" data-wow-delay=".5s"><a href="index.jsp">Trang Chủ</a><label>/</label>Sản Phẩm</h3>
                 <div class="clearfix"> </div>
             </div>
         </div>
@@ -267,7 +267,7 @@
                                             <li><h4>ƯU ĐÃI KHÁCH HÀNG :</h4></li>
                                             <li>Sản phẩm chính hãng</li>
                                             <li>Khuyến mãi đặt biệt</li>
-                                            <li>GIAO HÀNG MIỄN PHÍ VỚI HÓA ĐƠN TRÊN 2.000.000 Đ</li>
+                                            <li>GIAO HÀNG MIỄN PHÍ VỚI HÓA SẢN TRÊN 2.000.000 Đ</li>
                                             <li>Vận chuyển nhanh</li>
                                             <li>Bảo hành sản phẩm trọn đời</li>
                                             <li>Hỗ trợ trực tuyến dành cho khách hàng VIP</li>
@@ -328,7 +328,7 @@
 
 
                 </div>
-                <div class='fb-comments' data-num-posts='5' data-width='100%' expr:href='data:post.canonicalUrl'/></div>
+                <!-- <div class='fb-comments' data-num-posts='5' data-width='100%' expr:href='data:post.canonicalUrl'/></div> -->
             <!----->
             <div class="clearfix"> </div>
             <div class="page-header">
