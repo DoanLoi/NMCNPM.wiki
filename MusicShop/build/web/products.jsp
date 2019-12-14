@@ -86,7 +86,7 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
 			<h2 class="animated wow fadeInLeft"
 				data-wow-delay=".5s">Sản Phẩm</h2>
 			<h3 class="animated wow fadeInRight"
-				data-wow-delay=".5s"><a href="index.jsp">Trang Chủ</a><label>/</label>Sản Phẩm<label>/</label>Nhạc Cụ
+             data-wow-delay=".5s"><a href="index.jsp">Trang Chủ</a><label>/</label>Sản Phẩm<label>/</label>Loại
 			</h3>
 			<div class="clearfix"> </div>
 		</div>
