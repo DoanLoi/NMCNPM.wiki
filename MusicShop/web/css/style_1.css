@@ -290,6 +290,7 @@ body a{
 	background-size: cover;
 	background-position: center bottom;
 	min-height:500px;
+        margin-bottom: 50px;
 }
 .banner_desc{
 	padding-top:9em;
@@ -1219,14 +1220,14 @@ ul.footer_social li a i:hover{
 			float:left;
 			margin: 5px 20px 5px 20px ;
 		}
-.item_add {
-  background: url(../images/plus.png) no-repeat 10px 10px #F54D5B;
+/*.item_add {*/
+/*  background: url(../images/plus.png) no-repeat 10px 10px #F54D5B;
   text-align: center;
   font-size: 11px;
   border-top-left-radius: 50%;
   border-top-right-radius: 50%;
   border-top-right-radius: 50%;
-  /* border-bottom-right-radius: 50%; */
+   border-bottom-right-radius: 50%; 
   border-bottom-left-radius: 50%;
   border-bottom-right-radius: 50%;
   border-top-left-radius: 50%;
@@ -1237,7 +1238,7 @@ ul.footer_social li a i:hover{
   font-size: 0.85em;
   border: none;
   outline:none;
-}	
+}	*/
 .item_add:hover{
 	background:url(../images/plus.png) no-repeat 10px 10px  rgb(3, 193, 167);
 }	

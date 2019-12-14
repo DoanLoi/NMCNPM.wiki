@@ -1,9 +1,3 @@
-<%-- 
-    Document   : thankyou
-    Created on : 02-Mar-2017, 22:35:11
-    Author     : NguyenDang
---%>
-
 <%@page import="get.ProductGet"%>
 <%@page import="model.Product"%>
 <%@page import="java.text.DecimalFormat"%>
@@ -12,7 +6,7 @@
 <html>
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <title>GUITAR SHOP - BK ACOUSTIC SHOP</title>
+        <title>BK SHOP</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 <meta name="keywords" content="Classic Style Responsive web template, Bootstrap Web Templates, Flat Web Templates, Android Compatible web template, 
@@ -58,19 +52,12 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
     DecimalFormat formatter = new DecimalFormat("###,###,###");
             %>
         <jsp:include page="header.jsp"></jsp:include>
-         <div class="banner-top">
-	<div class="container">
-		<h2 class="animated wow fadeInLeft" data-wow-delay=".5s">GUITAR SHOP</h2>
-		<h3 class="animated wow fadeInRight" data-wow-delay=".5s"><a href="index.jsp">Trang Chủ</a><label>/</label>Guitar Shop</h3>
-		<div class="clearfix"> </div>
-	</div>
-</div>
+     
          <div class="login">
 		<div class="container">
-                    <h4 align="justify"> Chúng tôi cung cấp đầy đủ và đa dạng các sản phẩm đàn guitar, từ đàn guitar acoustic đến dòng  guitar electric, guitar bass, guitar amplifier và phụ kiện. Các thương hiệu hàng đầu thế giới được phân phối như Taylor, Fender (những thương hiệu số một tại Mỹ), hay các thương hiệu nổi tiếng Châu Á như Greg Bennett (Hàn Quốc), Takamine và Suzuki (Japan),... với chất lượng và âm thanh cao cấp.
-                        Với nhiều bạn trẻ ngày nay rất thích chơi đàn guitar nhất là các bạn sinh viên thì cây đàn guitar là một vật thân thiết. Sau đây là nhiều mẫu đàn guitar với giá cả khác nhau của các thương hiệu nổi tiếng.</h4>
+                    <h4 align="justify"> Chúng tôi cung cấp đầy đủ và đa dạng các sản phẩm điện tử như CellPhone, Laptop, TV, ... từ những thương hiệu hàng đầu thế giới</h4>
          <div class="page-header">
-        <h3>GUITAR ACOUSTIC</h3>
+        <h3>Cell Phone</h3>
       </div>
         
          <div class=" animated wow fadeInRight" data-wow-delay=".1s">
@@ -108,7 +95,7 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
                                         <div class="container">
                                         
                                         <div class="page-header">
-        <h3>GUITAR BASS</h3>
+        <h3>Laptop</h3>
       </div>
         
          <div class="animated wow fadeInRight" data-wow-delay=".1s">
@@ -147,7 +134,7 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
                                         <div class="container">
                                         
                                         <div class="page-header">
-        <h3>GUITAR CLASSIC</h3>
+        <h3>TV</h3>
       </div>
         
          <div class="animated wow fadeInRight" data-wow-delay=".1s">
@@ -186,7 +173,7 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
                                         <div class="container">
                                         
                                         <div class="page-header">
-        <h3>GUITAR ELECTRIC</h3>
+        <h3>Tablet</h3>
       </div>
         
          <div class="animated wow fadeInRight" data-wow-delay=".1s">
@@ -220,47 +207,7 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
 						<%  } %>
 					<div class="clearfix"></div>
 					</div>
-                                        <div class="container">
-                                            <br>
-                                            <h4 align="justify"> Đàn Ukelele một nhạc cụ đang được các bạn trẻ rất yêu thích vì hình dáng nhỏ gọn, và mang lại những âm thanh vui tươi. Việt Thương cung cấp cho khách hàng những sản phẩm Ukelele chất lượng cao đến từ các thương hiệu nổi tiếng hàng đầu thế giới với âm thanh hay như: Ukulele Fender, Greg Bennett, Deviser,...
-Đàn ukulele phần lớn là dành cho các bé mới tập và dành cho những bạn đam mê cây đàn nhỏ xinh này. Nằm trong dòng họ của đàn guitar cho nên đàn ukulele có cấu tạo tương tự và âm thanh cũng đơn giản hơn đàn guitar. Chính vì thế mà đàn ukulele cũng có giá rẻ hơn nhiều so với guitar. </h4>
-                                        <div class="page-header">
-        <h3>UKULELE</h3>
-      </div>
-        
-         <div class="animated wow fadeInRight" data-wow-delay=".1s">
-                                            <% 
-                                for (Product p : productGet.getListProductByCategory(Long.parseLong(category_id_5))) {
-                                %>
-                                
-						<div class="col-sm-4 item-grid simpleCart_shelfItem">
-							<div class="grid-pro">
-								<div  class=" grid-product " >
-									<figure>		
-										<a href="single.jsp?productID=<%=p.getProductID()%>">
-											<div class="grid-img">
-												<img  src="<%=p.getProductImageBack()%>" class="img-responsive" alt="">
-											</div>
-											<div class="grid-img">
-												<img  src="<%=p.getProductImageForward()%>"  alt="" width="132%" height="180" class="img-responsive">
-											</div>			
-										</a>		
-									</figure>	
-								</div>
-								<div class="women">
-									<a href="#"><img src="images/ll.png" alt=""></a>
-									<h6><a href="single.jsp?productID=<%=p.getProductID()%>"><%=p.getProductName()%></a></h6>
-									<p><em class="item_price"><%=formatter.format(p.getProductPrice())%> VNĐ</em></p>
-									<a href="CartServlet?command=plus&productID=<%=p.getProductID()%>" data-text="Thêm vào giỏ" class="but-hover1 item_add">Thêm vào giỏ</a>
-								</div>
-							</div>
-						</div>
-				
-						<%  } %>
-					<div class="clearfix"></div>
-					</div>
-                                        
-                </div>
+                                       
         <div class="social animated wow fadeInUp" data-wow-delay=".1s">
 	<div class="container">
 		<div class="col-sm-3 social-ic">

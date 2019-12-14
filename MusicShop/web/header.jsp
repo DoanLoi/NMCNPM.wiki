@@ -112,21 +112,21 @@
                                 <span class="icon-bar"></span>
                             </button>
                             <div class="navbar-brand logo-nav-left ">
-                                <h1 class="animated wow pulse" data-wow-delay=".5s"><a href="index.jsp">BK<span> ACOUSTIC SHOP</span></a></h1>
+                                <h1 class="animated wow pulse" data-wow-delay=".5s"><a href="index.jsp">BK<span> ELECTRONIC SHOP</span></a></h1>
                             </div>
 
                         </div> 
                         <div class="collapse navbar-collapse" id="bs-megadropdown-tabs">
                             <ul class="nav navbar-nav">
-                                <li class="active"><a href="index.jsp" class="act">Trang Chủ</a></li>	
+                                <li class="active"><a href="index.jsp" class="act">Home</a></li>	
                                 <!-- Mega Menu -->
                                 <li class="dropdown">
-                                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">Nhạc Cụ <b class="caret"></b></a>
+                                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">Category <b class="caret"></b></a>
                                     <ul class="dropdown-menu multi">
                                         <div class="row">
                                             <div class="col-sm-4">
                                                 <ul class="multi-column-dropdown">
-                                                    <h4>BK MUSIC SHOP</h4>
+                                                    <h4>BK ELECTRONIC SHOP</h4>
 
                                                     <%
                                                         for (Category c : categoryget.getListCategory()) {
@@ -156,7 +156,7 @@
                                     </ul>
                                 </li>
                                 <li class="dropdown">
-                                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">Thương Hiệu <b class="caret"></b></a>
+                                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">Brand<b class="caret"></b></a>
                                     <ul class="dropdown-menu multi">
                                         <div class="row">
                                             <div class="col-sm-4">
@@ -191,8 +191,8 @@
                                     </ul>
                                 </li>	
 
-                                <li><a href="navigate.jsp">Tài Khoản</a></li>
-                                <li><a href="contact.jsp">Liên Hệ</a></li>
+                                <li><a href="navigate.jsp">Account</a></li>
+                                <li><a href="contact.jsp">Contact</a></li>
                             </ul>
                         </div>
                     </nav>

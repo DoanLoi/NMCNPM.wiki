@@ -18,7 +18,7 @@
 			<h1>iPhone 11 Pro</h1>
 			<h2>Pro cameras. Pro display. Pro performance</h2>
 			<div class="button">
-			      <a href="#" class="hvr-shutter-out-horizontal">Shop Now</a>
+			      <a href="guitar.jsp" class="hvr-shutter-out-horizontal">Shop Now</a>
 			    </div>
 		</div>
 	</div>
