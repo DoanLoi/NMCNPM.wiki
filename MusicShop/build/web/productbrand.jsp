@@ -4,6 +4,7 @@
     Author     : NguyenDang
 --%>
 
+<%@page import="get.BrandGet"%>
 <%@page import="java.text.DecimalFormat"%>
 <%@page import="get.CategoryGet"%>
 <%@page import="model.Category"%>
@@ -67,7 +68,8 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
         ProductGet productGet = new ProductGet();     
     String category_id = "";
     String brand_id = "";
-    
+    BrandGet brandget = new BrandGet();
+  
     if(request.getParameter("brand")!=null){
     brand_id = request.getParameter("brand");
     }
@@ -81,7 +83,7 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
 			<h2 class="animated wow fadeInLeft"
 				data-wow-delay=".5s">Sản Phẩm</h2>
 			<h3 class="animated wow fadeInRight"
-				data-wow-delay=".5s"><a href="index.jsp">Trang Chủ</a><label>/</label>Sản Phẩm<label>/</label>Nhạc Cụ
+             data-wow-delay=".5s"><a href="index.jsp">Trang Chủ</a><label>/</label>Sản Phẩm<label>/</label>Thương Hiệu
 			</h3>
 			<div class="clearfix"> </div>
 		</div>
