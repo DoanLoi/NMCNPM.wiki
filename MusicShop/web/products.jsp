@@ -104,13 +104,13 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
 					<div class="price-head">
 					<div class="col-md-6 price-head1">
                                         <div class="price-top1">
-                                            <span class="price-top">$</span>
+                                            <span class="price-top">VND</span>
                                             <input type="text"  value="0">
                                         </div>
                                     </div>
 									<div class="col-md-6 price-head2">
                                         <div class="price-top1">
-                                            <span class="price-top">$</span>
+                                            <span class="price-top">VND</span>
                                             <input type="text"  value="500">
                                         </div>
                                     </div>
