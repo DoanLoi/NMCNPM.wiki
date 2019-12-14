@@ -140,14 +140,14 @@
                     <div class="price-head">
                         <div class="col-md-6 price-head1">
                             <div class="price-top1">
-                                <span class="price-top">$</span>
-                                <input type="text"  value="0">
+                                <span class="price-top">VND</span>
+                                <input type="text"  value="100000">
                             </div>
                         </div>
                         <div class="col-md-6 price-head2">
                             <div class="price-top1">
-                                <span class="price-top">$</span>
-                                <input type="text"  value="500">
+                                <span class="price-top">VND</span>
+                                <input type="text"  value="5000000">
                             </div>
                         </div>
                         <div class="clearfix"></div>
@@ -155,7 +155,7 @@
                 </div>
                 <!--//price-->
                 <!--colors-->
-                <div class="colors animated wow fadeInLeft animated" data-wow-delay=".5s" >
+                <!-- <div class="colors animated wow fadeInLeft animated" data-wow-delay=".5s" >
                     <h3>Màu Sắc</h3>
 
                     <div class="color-top">
@@ -170,7 +170,7 @@
                             <li><a href="#"><i class="color7"></i></a></li>
                         </ul>
                     </div>
-                </div>
+                </div> -->
 
 
                 <!--//colors-->

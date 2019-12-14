@@ -801,6 +801,8 @@ ul.cate ul {
 /*--price--*/
 .price-top1 {
     border: 1px solid #999;
+    display: flex;
+    font-size: 13px;
 }
 span.price-top {
     display: inline-block;
