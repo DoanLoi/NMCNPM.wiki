@@ -19,6 +19,7 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
 <!-- //for-mobile-apps -->
 <link href="css/bootstrap.css" rel="stylesheet" type="text/css" media="all" />
 <link href="css/style.css" rel="stylesheet" type="text/css" media="all" />
+<link href="css/style_1.css" rel="stylesheet" type="text/css" media="all" />
 <!-- js -->
 <script src="js/jquery.min.js"></script>
 <!-- //js -->
@@ -40,6 +41,7 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
     </head>
     <body>
         <jsp:include page="header.jsp"></jsp:include>
+         <jsp:include page="banner_1.jsp"></jsp:include>
      
         <jsp:include page="content.jsp"></jsp:include>
         <div class="social animated wow fadeInUp" data-wow-delay=".1s">
